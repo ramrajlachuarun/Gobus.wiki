@@ -1,0 +1,1 @@
+<dl class="snippet"><dt class="label">Current</dt><dd><p class="abstract-trunc">Talent Scout at Freshdesk Inc.</p><p class="abstract-trunc">Founder at Madras In Motion</p></dd><dt class="label">Past</dt><dd><p class="abstract-trunc">Talent Acquisition at Practo Technologies Pvt Ltd</p><p class="abstract-trunc">Commissioned Artist at BBC</p></dd></dl>
